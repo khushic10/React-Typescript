@@ -9,7 +9,7 @@ const Navbar: React.FC = () => {
 	};
 
 	const dayContents: Record<string, string[]> = {
-		"Day 1": ["Basic"],
+		"Day 1": ["Basic", "UseState", "UseEffect", "Type Component"],
 		"Day 2": [],
 		"Day 3": [],
 		"Day 4": [],
